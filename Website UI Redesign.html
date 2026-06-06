@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website UI Redesign Case Study</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+section{
+padding:80px 10%;
+}
+
+h1,h2,h3{
+font-weight:700;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.8)),
+url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+background-size:cover;
+background-position:center;
+}
+
+.hero-content h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:1.2rem;
+color:#cbd5e1;
+margin-bottom:30px;
+}
+
+.btn{
+padding:14px 30px;
+background:#3b82f6;
+border:none;
+border-radius:10px;
+color:white;
+font-size:1rem;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+background:#2563eb;
+}
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.1);
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#60a5fa;
+}
+
+.moodboard{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.mood-item{
+height:220px;
+border-radius:20px;
+overflow:hidden;
+}
+
+.mood-item img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.color-palette{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.color{
+width:120px;
+height:120px;
+border-radius:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+.mockups{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:30px;
+}
+
+.mockup{
+background:white;
+border-radius:20px;
+padding:20px;
+}
+
+.mockup img{
+width:100%;
+border-radius:10px;
+}
+
+.style-guide{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.typography h1{
+font-size:42px;
+}
+
+.typography h2{
+font-size:30px;
+}
+
+.typography p{
+font-size:16px;
+color:#cbd5e1;
+}
+
+.footer{
+text-align:center;
+padding:40px;
+background:#020617;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:2.5rem;
+}
+
+.style-guide{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Website UI Redesign</h1>
+<p>Improving usability through visual hierarchy, modern UI patterns and responsive design.</p>
+<button class="btn">View Case Study</button>
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Heuristic Evaluation</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Visibility of Status</h3>
+<p>Users struggled to understand current progress and completion state.</p>
+</div>
+
+<div class="card">
+<h3>Consistency</h3>
+<p>Buttons and navigation behaved differently across pages.</p>
+</div>
+
+<div class="card">
+<h3>Recognition over Recall</h3>
+<p>Important actions were hidden and difficult to discover.</p>
+</div>
+
+<div class="card">
+<h3>Minimal Design</h3>
+<p>Information overload reduced focus and usability.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Mood Board</h2>
+
+<div class="moodboard">
+
+<div class="mood-item">
+<img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb">
+</div>
+
+<div class="mood-item">
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72">
+</div>
+
+<div class="mood-item">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+</div>
+
+<div class="mood-item">
+<img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931">
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Style Guide</h2>
+
+<div class="style-guide">
+
+<div class="typography">
+<h1>Poppins Heading</h1>
+<h2>Sub Heading</h2>
+<p>
+Body typography using modern readable font system.
+</p>
+</div>
+
+<div>
+
+<div class="color-palette">
+
+<div class="color" style="background:#2563eb;">
+#2563EB
+</div>
+
+<div class="color" style="background:#22c55e;">
+#22C55E
+</div>
+
+<div class="color" style="background:#f8fafc;color:black;">
+#F8FAFC
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">High Fidelity Mockups</h2>
+
+<div class="mockups">
+
+<div class="mockup">
+<img src="https://via.placeholder.com/700x450?text=Desktop+Mockup">
+</div>
+
+<div class="mockup">
+<img src="https://via.placeholder.com/350x650?text=Mobile+Mockup">
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Responsive Design Strategy</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Desktop</h3>
+<p>Multi-column dashboard layout with enhanced analytics.</p>
+</div>
+
+<div class="card">
+<h3>Tablet</h3>
+<p>Flexible grid system and collapsible navigation.</p>
+</div>
+
+<div class="card">
+<h3>Mobile</h3>
+<p>Single-column layout with thumb-friendly interactions.</p>
+</div>
+
+</div>
+
+</section>
+
+<div class="footer">
+<h3>UI/UX Redesign Case Study</h3>
+<p>Designed using UX principles and responsive design best practices.</p>
+</div>
+
+</body>
+</html>
